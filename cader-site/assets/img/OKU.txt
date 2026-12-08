@@ -1,0 +1,10 @@
+Bu klasöre aşağıdaki adlarla fotoğraf koyduğunuzda ilgili alanın arka planında demo görsel yerine sizinki görünür (yatay, en az 1600 px):
+
+Ana sayfa manşeti
+slider_1.jpg, slider_2.jpg, slider_3.jpg
+
+Sayfa başlığı bantları (menü bölümüne göre)
+baslik_cader.jpg, baslik_bolgemiz.jpg, baslik_faaliyet.jpg, baslik_guncel.jpg, baslik_is.jpg, baslik_multimedya.jpg, baslik_genel.jpg
+
+Ana sayfa Bölgemiz kutuları ve Mahalleler
+caykara.jpg, dernekpazari.jpg, tarih.jpg, kultur.jpg, sozluk.jpg, kisiler.jpg

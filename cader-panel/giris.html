@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Giriş · ÇADER Yönetim Paneli</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/panel.css">
+</head>
+<body class="bare">
+<div class="auth"><div class="auth-l"><img src="assets/logo-beyaz.png" alt="" width="96" height="96"><h1>Dernek masası tek ekranda.</h1><p>Haberler, etkinlikler, vefat ilanları, iş rehberi ve arşiv aynı panelde. Değişiklikler doğrudan yayına yansır; her işlem öncesi ve sonrası hâliyle denetim izine yazılır.</p><small style="opacity:.8">Yalnız ÇADER ekibi içindir.</small></div>
+<div class="auth-r"><div class="auth-b"><img src="assets/logo-beyaz.png" alt="ÇADER" width="64" height="64"><h2>Panele Giriş</h2>
+<div data-view="giris"><form class="fg one" data-auth><div class="f"><label for="f363">E-posta <i>*</i></label><input id="f363" type="email" value="" placeholder="ad.soyad@cader.ornek" required><small></small></div><div class="f"><label for="f364">Parola <i>*</i></label><input id="f364" type="password" value="" placeholder="" required><small></small></div><div class="auth-row"><label class="chip ck"><input type="checkbox" checked><span>Beni Hatırla</span></label><button class="lnk" type="button" data-show="sifre">Şifremi unuttum</button></div>
+<button class="btn primary" type="submit">Giriş Yap</button></form><p class="hint" style="margin-top:12px">Bu cihaz hatırlanırsa oturum 30 gün açık kalır; yeni cihazda e-posta kodu istenir.</p></div>
+<div data-view="sifre" hidden><form class="fg one" onsubmit="return false"><div class="f"><label for="f365">E-posta <i>*</i></label><input id="f365" type="email" value="" placeholder="" required><small>Hesabınız varsa sıfırlama bağlantısı gönderilir.</small></div><button class="btn primary" type="button" data-show="kod" data-toast="Sıfırlama bağlantısı gönderildi">Sıfırlama Bağlantısı Gönder</button></form>
+<p style="margin-top:12px"><button class="lnk" type="button" data-show="giris">Girişe dön</button></p></div>
+<div data-view="kod" hidden><form class="fg one" data-auth><div class="f"><label for="f366">Doğrulama kodu <i>*</i></label><input id="f366" type="text" value="" placeholder="6 haneli kod" required><small>İki adımlı doğrulama uygulamanızdaki kodu girin.</small></div><button class="btn primary" type="submit">Doğrula ve Gir</button></form><p style="margin-top:12px"><button class="lnk" type="button" data-show="giris">Girişe dön</button></p></div>
+<p class="hint">Panel hesabı yalnız davetle açılır. Erişim sorunu için dernek yönetimine başvurun.</p></div></div></div>
+<div class="toasts" data-toasts aria-live="polite"></div>
+<script src="assets/panel.js"></script>
+</body>
+</html>

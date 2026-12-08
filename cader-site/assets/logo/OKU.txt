@@ -1,0 +1,15 @@
+FİRMA LOGOLARI
+
+Ana sayfadaki 'Hemşehri işletmeleri' şeridi logoları bu klasörden okur.
+Logo yoksa firmanın baş harfleri gösterilir.
+
+Dosya biçimi: PNG, saydam zemin, yatay logo, en az 400 px genişlik.
+Dosya adları:
+  yildiz-firin.png
+  aydin-yapi.png
+  sahin-dis-klinigi.png
+  kaya-hukuk-burosu.png
+  uzungol-pansiyon.png
+  celik-market.png
+  dogan-yazilim.png
+  kondu-cay-evi.png

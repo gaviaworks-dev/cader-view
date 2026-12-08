@@ -1,0 +1,8 @@
+YAZI TİPİ (Gilroy)
+
+Panel, referans paneldeki Gilroy yazı tipini kullanır.
+Önce bu klasöre bakar; dosya yoksa referans panelin yayındaki kopyasından (internetten) yükler.
+İnternetsiz çalışması için şu iki dosyayı dadahaber-panel-prototip/assets/font klasöründen buraya kopyalayın:
+
+  Gilroy-Medium.ttf
+  Gilroy-ExtraBold.otf
