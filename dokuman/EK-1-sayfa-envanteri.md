@@ -9,7 +9,6 @@ Her satır pakette gerçek bir dosyadır. "Tür" sütunu sayfanın yazılımda h
 |---|---|---|---|
 | 404.html | Sayfa Bulunamadı | liste / içerik |  |
 | arama.html | Arama | liste / içerik | form var |
-| bagis.html | Bağış Yap | liste / içerik |  |
 | bakim.html | Bakım Çalışması | liste / içerik |  |
 | baskanin-mesaji.html | Başkanın Mesajı | liste / içerik |  |
 | bolge-tarihi.html | Tarih | liste / içerik |  |
@@ -46,6 +45,7 @@ Her satır pakette gerçek bir dosyadır. "Tür" sütunu sayfanın yazılımda h
 | tarihce.html | Tarihçe | liste / içerik |  |
 | tuzuk.html | Tüzük | liste / içerik |  |
 | vefat-bildir.html | Vefat Bildir | form | form var |
+| vefat-detay-mesajsiz.html | Mehmet Kara | detay | form var |
 | vefat-detay.html | Hatice Yıldız | detay | form var |
 | vefat.html | Vefat ve Taziye | liste / içerik |  |
 | video-detay.html | Derneğimizin tanıtım filmi | detay |  |
@@ -111,7 +111,7 @@ Her satır pakette gerçek bir dosyadır. "Tür" sütunu sayfanın yazılımda h
 | sayfalar.html | Sayfalar | liste |  |
 | sistem-raporu.html | Sistem Raporu | özel ekran |  |
 | sistem-sagligi.html | Sistem Sağlığı | özel ekran | sekmeler: Genel Bakış · Kuyruklar · Zamanlanmış Görevler |
-| site-ayarlari.html | Site Ayarları | düzenleme | sekmeler: Kimlik · İletişim · SEO · Diller · Limitler · Footer · Bağış · Bakım Modu · Özellik Anahtarları |
+| site-ayarlari.html | Site Ayarları | düzenleme | sekmeler: Kimlik · İletişim · SEO · Diller · Limitler · Footer · Vefat · Bakım Modu · Özellik Anahtarları |
 | site-istatistikleri.html | Site İstatistikleri | özel ekran | sekmeler: Genel Bakış · Kaynaklar · Sayfalar · Kitle · Cihaz |
 | sozluk.html | Yöresel Sözlük | liste |  |
 | tarihce-duzenle.html | Dönüm Noktası Düzenle | düzenleme | sekmeler: Detay |

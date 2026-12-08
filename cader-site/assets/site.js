@@ -206,3 +206,6 @@
 
 // Escape ile mobil menü kapanır
 document.addEventListener('keydown',function(e){ if(e.key!=='Escape')return; var d=document.querySelector('[data-drawer]'); if(d&&!d.hidden){d.hidden=true;document.body.style.overflow=''} });
+
+// vefat: hiç taziye mesajı yoksa boş durum görünür
+(function(){ var e=document.querySelector('[data-tz-empty]'); if(e)e.hidden=document.querySelectorAll('.tz:not(.dernek)').length>0 })();

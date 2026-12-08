@@ -5,7 +5,7 @@ Sitedeki her form, alanları, zorunlulukları ve karakter sınırlarıyla. Büt�
 
 ## etkinlik-detay.html — Geleneksel Hemşehri Buluşması
 
-Gönder düğmesi: Katılımımı bildir · alan sayısı: 9
+Gönder düğmesi: Katılımımı bildir · alan sayısı: 7
 
 | Alan | Tür | Zorunlu | En çok karakter |
 |---|---|---|---|
@@ -14,8 +14,6 @@ Gönder düğmesi: Katılımımı bildir · alan sayısı: 9
 | Katılım şekli (yalnız / birden fazla kişiyle) | tek seçim | evet |  |
 | Yetişkin sayısı | seçim listesi |  |  |
 | Çocuk sayısı | seçim listesi |  |  |
-| Mahalleniz / köyünüz | metin |  |  |
-| E-posta | e-posta |  |  |
 | Notunuz | çok satırlı metin |  |  |
 | KVKK aydınlatma onayı | onay kutusu | evet |  |
 
@@ -141,6 +139,18 @@ Gönder düğmesi: Bildirimi gönder · alan sayısı: 22
 | Adınız soyadınız | metin | evet |  |
 | Telefonunuz | telefon | evet |  |
 | Merhuma yakınlığınız | metin | evet |  |
+| KVKK aydınlatma onayı | onay kutusu | evet |  |
+
+
+## vefat-detay-mesajsiz.html — Mehmet Kara
+
+Gönder düğmesi: Mesajı gönder · alan sayısı: 4
+
+| Alan | Tür | Zorunlu | En çok karakter |
+|---|---|---|---|
+| Ad Soyad | metin | evet |  |
+| Yakınlığınız | metin |  |  |
+| Mesajınız | çok satırlı metin | evet |  |
 | KVKK aydınlatma onayı | onay kutusu | evet |  |
 
 

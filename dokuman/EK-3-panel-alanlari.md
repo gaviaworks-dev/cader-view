@@ -34,8 +34,8 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 |---|---|---|---|
 | Bu Platformda Paylaş Kapalıysa gönderi bu platforma gitmez; metin ve kırpım saklanır | onay kutusu |  |  |
 | Gönderi metni | çok satırlı metin |  |  |
-| smrf246 | tek seçim |  |  |
-| smyf246 | tek seçim |  |  |
+| smrf247 | tek seçim |  |  |
+| smyf247 | tek seçim |  |  |
 | Gönderim zamanı | tarih-saat |  |  |
 
 
@@ -127,8 +127,8 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 |---|---|---|---|
 | Bu Platformda Paylaş Kapalıysa gönderi bu platforma gitmez; metin ve kırpım saklanır | onay kutusu |  |  |
 | Gönderi metni | çok satırlı metin |  |  |
-| smrf278 | tek seçim |  |  |
-| smyf278 | tek seçim |  |  |
+| smrf279 | tek seçim |  |  |
+| smyf279 | tek seçim |  |  |
 | Gönderim zamanı | tarih-saat |  |  |
 
 
@@ -396,13 +396,13 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 
 | Alan | Tür | Zorunlu | En çok karakter |
 |---|---|---|---|
-| f374 | tek seçim |  |  |
+| f375 | tek seçim |  |  |
 | İçerik türü | seçim listesi |  |  |
 | İçerik | seçim listesi | evet |  |
 | Bu Platformda Paylaş Kapalıysa gönderi bu platforma gitmez; metin ve kırpım saklanır | onay kutusu |  |  |
 | Gönderi metni | çok satırlı metin |  |  |
-| smrf377 | tek seçim |  |  |
-| smyf377 | tek seçim |  |  |
+| smrf378 | tek seçim |  |  |
+| smyf378 | tek seçim |  |  |
 | Gönderim zamanı | tarih-saat |  |  |
 
 
@@ -553,8 +553,8 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 |---|---|---|---|
 | Bu Platformda Paylaş Kapalıysa gönderi bu platforma gitmez; metin ve kırpım saklanır | onay kutusu |  |  |
 | Gönderi metni | çok satırlı metin |  |  |
-| smrf218 | tek seçim |  |  |
-| smyf218 | tek seçim |  |  |
+| smrf219 | tek seçim |  |  |
+| smyf219 | tek seçim |  |  |
 | Gönderim zamanı | tarih-saat |  |  |
 
 
@@ -744,8 +744,8 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 |---|---|---|---|
 | Bu Platformda Paylaş Kapalıysa gönderi bu platforma gitmez; metin ve kırpım saklanır | onay kutusu |  |  |
 | Gönderi metni | çok satırlı metin |  |  |
-| smrf155 | tek seçim |  |  |
-| smyf155 | tek seçim |  |  |
+| smrf156 | tek seçim |  |  |
+| smyf156 | tek seçim |  |  |
 | Gönderim zamanı | tarih-saat |  |  |
 
 
@@ -1016,15 +1016,12 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 | Gavia Works imzası Sağ altta gösterilir · kapatılamaz. | onay kutusu |  |  |
 
 
-**Sekme: Bağış**
+**Sekme: Vefat**
 
 | Alan | Tür | Zorunlu | En çok karakter |
 |---|---|---|---|
-| Banka | metin |  |  |
-| Hesap adı | metin |  |  |
-| IBAN | metin |  |  |
-| Açıklama satırı notu | metin |  |  |
-| Bağış sayfası metni | çok satırlı metin |  | 300 |
+| Mesaj metni | çok satırlı metin |  | 240 |
+| Mesaj yokken görünen satır | metin |  | 140 |
 
 
 **Sekme: Bakım Modu**
@@ -1133,6 +1130,8 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 | Gün ve saatler | metin |  |  |
 | Siteden taziye mesajı alınsın Mesajlar onaydan sonra yayımlanır. | onay kutusu |  |  |
 | Taziye mesajları kapanış tarihi | tarih |  |  |
+| Dernek taziye mesajı gösterilsin Taziye bölümünün en üstünde, dernek amblemiyle sabit durur. | onay kutusu |  |  |
+| Mesaj metni | çok satırlı metin |  | 240 |
 
 
 **Sekme: Taziye Mesajları**
@@ -1149,8 +1148,8 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 |---|---|---|---|
 | Bu Platformda Paylaş Kapalıysa gönderi bu platforma gitmez; metin ve kırpım saklanır | onay kutusu |  |  |
 | Gönderi metni | çok satırlı metin |  |  |
-| smrf107 | tek seçim |  |  |
-| smyf107 | tek seçim |  |  |
+| smrf108 | tek seçim |  |  |
+| smyf108 | tek seçim |  |  |
 | Gönderim zamanı | tarih-saat |  |  |
 
 
@@ -1200,8 +1199,8 @@ Her düzenleme ekranındaki sekmeler ve alanlar. Bu liste veri modelindeki sütu
 |---|---|---|---|
 | Bu Platformda Paylaş Kapalıysa gönderi bu platforma gitmez; metin ve kırpım saklanır | onay kutusu |  |  |
 | Gönderi metni | çok satırlı metin |  |  |
-| smrf262 | tek seçim |  |  |
-| smyf262 | tek seçim |  |  |
+| smrf263 | tek seçim |  |  |
+| smyf263 | tek seçim |  |  |
 | Gönderim zamanı | tarih-saat |  |  |
 
 

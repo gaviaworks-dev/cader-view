@@ -1,7 +1,7 @@
 # ÇADER · Yazılım Teslim Dosyası
 
 **Proje:** Çaykara ve Dernekpazarı Kültür Yardımlaşma Derneği (ÇADER) web sitesi ve yönetim paneli
-**Hazırlayan:** Gavia Works · **Tarih:** 2 Aralık 2026
+**Hazırlayan:** Gavia Works · **Tarih:** 6 Aralık 2026 (Revizyon 25)
 **Kapsam:** Onaylanmış arayüzün çalışan HTML/CSS/JS prototipi. Sunucu tarafı, veritabanı ve gerçek içerik bu pakette yoktur; yazılım ekibi bu dosyaya göre kuracaktır.
 
 ## 1. Paket içeriği
@@ -19,13 +19,13 @@ Sayfalar düz HTML'dir, derleme adımı yoktur. Sunucu gerektirmez; çift tıkla
 
 ## 2. Kesinleşmiş kapsam kararları
 
-- Üye alanı ve aidat takibi **yok**. Burs **yok**. Çevrim içi ödeme **yok**; Bağış sayfasında yalnız banka hesap bilgisi gösterilir.
+- Üye alanı ve aidat takibi **yok**. Burs **yok**. **Bağış bölümü tamamen kaldırıldı:** bağış sayfası, menü ve footer düğmeleri, ana sayfa bağış bandı, panelde banka hesabı ayarı **yok**. Çevrim içi ödeme **yok**.
 - Hemşehri iş rehberi ve kariyer bölümü **var**; ikisi birbirinden bağımsızdır (İş Rehberi = firmalar, Kariyer = ilanlar ve iş arayanlar).
-- Menü: ÇADER · Bölgemiz · Faaliyetler · Güncel · İş & Kariyer · Multimedya · İletişim · Bağış Yap. Logo ortadadır.
+- Menü: ÇADER · Bölgemiz · Faaliyetler · Güncel · İş & Kariyer · Multimedya · İletişim. Logo ortadadır; menünün sağ ucunda (eski Bağış Yap düğmesinin yerinde) arama düğmesi durur.
 - Yemek/mutfak bölümü **yok**. "Galeri" yerine "Multimedya" (Fotoğraf, Video, Hafıza Arşivi).
-- Etkinlik katılımı: "yalnız" ya da "birden fazla kişiyle" (yetişkin ve çocuk sayısı). Form açılır pencerededir; etkinlik "iletişimle katılım" olarak da işaretlenebilir.
+- Etkinlik katılımı: "yalnız" ya da "birden fazla kişiyle" (yetişkin ve çocuk sayısı). Form açılır pencerededir ve yalnız sayfadaki “Yerinizi ayırtın” kutusundan açılır (başlıktaki “Katılmak istiyorum / Sorum var” düğmeleri kaldırıldı). Formda yalnız ad soyad, telefon, katılım şekli ve not sorulur; **mahalle / köy ve e-posta sorulmaz**. Etkinlik "iletişimle katılım" olarak da işaretlenebilir.
 - İş arayanların kişisel bilgileri sitede yayımlanmaz; yalnız kişinin onayıyla firmaya iletilir.
-- Vefat bildirimi siteden yapılır, aile teyidinden sonra yayımlanır; taziye mesajları onaydan sonra görünür.
+- Vefat bildirimi siteden yapılır, aile teyidinden sonra yayımlanır; taziye mesajları onaydan sonra görünür. Taziye bölümünün en üstünde dernek adına sabit bir taziye mesajı durur (panelden değiştirilir / kapatılır); hiç mesaj yoksa “Henüz taziye mesajı yazılmadı…” satırı görünür (`vefat-detay-mesajsiz.html`).
 - Bütün formlarda KVKK aydınlatma onayı zorunludur.
 - Sağ altta `</> Gavia Works` imzası her sayfada durur.
 
@@ -47,6 +47,9 @@ Kurallar (bütün sayfalarda geçerli):
 - Kişi görselleri, ok düğmeleri ve ikon rozetleri yuvarlak değil, köşeli karedir. Yuvarlak kalan yalnız dernek amblemi, harita iğnesi ve zaman çizgisi noktasıdır.
 - Sekme menüleri ortalıdır. Akordeonlarda biri açılınca diğeri kapanır.
 - Ana sayfa bölümleri zebra düzenindedir: beyaz ve açık zemin sırayla.
+- İlçeler sayfasında bloklar sırayla ters dizilir: Çaykara'da yazı solda görsel sağda, Dernekpazarı'nda görsel solda yazı sağda (900 px altında tek sütun, görsel üstte).
+- Firma logoları (İş Rehberi listesi, firma detayı, ana sayfa logo şeridi) sade beyaz kutudadır; logo dosyası varsa logo, yoksa baş harfler görünür.
+- Kariyer ilan kartı sadedir: başlık + firma, altında ince çizgi, altında konum ve tarih.
 - Üst bar bordo; sayfa kaydırılınca sabit menünün altına yumuşak gölge gelir.
 - Footer sayfanın altından "perde" gibi açılır; içerik sabittir.
 
@@ -70,14 +73,14 @@ Panel, Dada Haber yönetim paneli prototipinin ölçülerine göre kurulmuştur 
 
 | Grup | Sayfalar |
 |---|---|
-| Ana sayfa | `index.html`: sağda kartlı manşet, son gelişmeler + kısayollar, haberler, başkanın mesajı, bölgemiz, işletme logoları (tek satır slider), kaybettiklerimiz / hikâyeler, multimedya, bağış bandı |
+| Ana sayfa | `index.html`: sağda kartlı manşet, son gelişmeler + kısayollar, haberler, başkanın mesajı, bölgemiz, işletme logoları (tek satır slider), kaybettiklerimiz / hikâyeler, multimedya |
 | ÇADER | hakkimizda, baskanin-mesaji, tarihce, kurullar, kurucular-baskanlar, tuzuk |
 | Bölgemiz | ilceler, mahalleler, bolge-tarihi, kultur-gelenek, sozluk, taninmis-kisiler, kisi-detay |
 | Faaliyetler | faaliyetler, faaliyet-detay |
-| Güncel | haberler, haber-detay, duyurular, etkinlikler, etkinlik-detay, vefat, vefat-detay, vefat-bildir, hikayeler, hikaye-detay |
+| Güncel | haberler, haber-detay, duyurular, etkinlikler, etkinlik-detay, vefat, vefat-detay, vefat-detay-mesajsiz (boş durum örneği), vefat-bildir, hikayeler, hikaye-detay |
 | İş & Kariyer | is-rehberi, firma-detay, firma-ekle, kariyer, ilan-detay, ilan-ver, is-ariyorum |
 | Multimedya | fotograf-galerisi, video-galerisi, video-detay, roportaj-detay, hafiza-arsivi |
-| Diğer | iletisim, bagis, arama, yasal, 404, bakim |
+| Diğer | iletisim, arama, yasal, 404, bakim |
 
 Tam liste: `dokuman/EK-1-sayfa-envanteri.md`. Form alanları: `dokuman/EK-2-site-formlari.md`.
 
@@ -91,16 +94,16 @@ Tam liste: `dokuman/EK-1-sayfa-envanteri.md`. Form alanları: `dokuman/EK-2-site
 | Faaliyetler | faaliyetler, faaliyet-detay |
 | Hemşehri Hikâyeleri | hikayeler, hikaye-detay |
 | Etkinlikler (+ Katılım Kayıtları) | etkinlikler, etkinlik-detay, katılım formu |
-| Vefat ve Taziye (+ Taziye Mesajları) | vefat, vefat-detay, vefat-bildir |
+| Vefat ve Taziye (+ Taziye Mesajları, ilan bazında Dernek Taziye Mesajı) | vefat, vefat-detay, vefat-bildir |
 | İlçeler, Mahalleler, Bölge Tarihi, Kültür ve Gelenek, Yöresel Sözlük, Tanınmış Kişiler | Bölgemiz sayfaları |
-| Firmalar (+ Sektörler, Talepler) | is-rehberi, firma-detay, firma-ekle, ana sayfa logo şeridi |
+| Firmalar (+ Sektörler, Talepler) | is-rehberi, firma-detay (firmanın açık ilanları bloğu dahil), firma-ekle, ana sayfa logo şeridi |
 | İlanlar (+ Başvurular), İş Arayanlar | kariyer, ilan-detay, ilan-ver, is-ariyorum |
 | Fotoğraf Galerisi, Video Galerisi, Hafıza Arşivi, Medya Havuzu | Multimedya sayfaları |
 | Kurullar, Kurucular ve Başkanlar, Tarihçe | ÇADER sayfaları |
-| Sayfalar | hakkimizda, baskanin-mesaji, tuzuk, bagis, iletisim metinleri |
+| Sayfalar | hakkimizda, baskanin-mesaji, tuzuk, iletisim metinleri |
 | Gönderi Oluştur, Yayın Takvimi, Hesaplar | sosyal medya paylaşımı (site dışı) |
 | Gelen Mesajlar | iletisim formu ve diğer formlardan gelenler |
-| Site Ayarları | kimlik, iletişim, footer, banka hesabı, bakım modu, özellik anahtarları |
+| Site Ayarları | kimlik, iletişim, footer, vefat (varsayılan dernek taziye mesajı), bakım modu, özellik anahtarları |
 | Yasal Metinler | yasal, formlardaki KVKK onayı |
 | Kullanıcılar, Roller ve Yetki, Entegrasyonlar, Sistem Raporu, Site İstatistikleri, Denetim İzi, Sistem Sağlığı | panel içi |
 
@@ -116,8 +119,8 @@ Alan listeleri: `dokuman/EK-3-panel-alanlari.md`.
 | Faaliyet | Alan | Süreç: devam ediyor / tamamlandı. |
 | Hikâye | Kişi bilgisi, Firma (isteğe bağlı) | Tür: söyleşi / başarı hikâyesi. |
 | Etkinlik | Tür, Program satırları, İletişim noktası | Katılım şekli: çevrim içi kayıt / iletişimle / kayıt gerekmez. Kontenjan, son kayıt. |
-| Katılım kaydı | Etkinlik | Ad, telefon, yalnız / birden fazla, yetişkin ve çocuk sayısı, mahalle, KVKK onayı. |
-| Vefat ilanı | Mahalle, Yakınlar | Durum: onay bekliyor / yayında / taslak. Yakın telefonu yalnız aile onayıyla görünür. |
+| Katılım kaydı | Etkinlik | Ad, telefon, yalnız / birden fazla, yetişkin ve çocuk sayısı, not, KVKK onayı. Mahalle ve e-posta alanı **yok**. |
+| Vefat ilanı | Mahalle, Yakınlar | Durum: onay bekliyor / yayında / taslak. Yakın telefonu yalnız aile onayıyla görünür. Alanlar: dernek taziye mesajı göster (evet/hayır), mesaj metni (boşsa Site Ayarları'ndaki varsayılan). |
 | Taziye mesajı | Vefat ilanı | Moderasyon: onay bekliyor / yayında / gizli / spam. |
 | İlçe, Mahalle | Mahalle → İlçe | Eski ad, muhtar, yaylalar. Nüfus ve rakam alanları kaynak ister. |
 | Tarih dönemi, Kültür yazısı | Kaynaklar | Kaynağı girilmemiş dönem yayımlanamaz. |
@@ -125,7 +128,7 @@ Alan listeleri: `dokuman/EK-3-panel-alanlari.md`.
 | Tanınmış kişi | Alan, Mahalle | Hayattaki kişiler için yayın onayı zorunlu. |
 | Firma | Sektör, Yetkili | Logo, onay akışı, "öne çıkan", ana sayfa logo şeridi. |
 | Firma talebi | Firma | Personel / stajyer; ilana dönüştürülebilir. |
-| İlan | Firma | Tür, son başvuru; süresi dolunca kendiliğinden kapanır. |
+| İlan | Firma | Tür, son başvuru; süresi dolunca kendiliğinden kapanır. Yayındaki ilanlar firma detay sayfasında “Açık ilanlar” başlığıyla listelenir; ilan yoksa blok gizlenir. |
 | İlan başvurusu | İlan | Özgeçmiş dosyası, KVKK onayı. |
 | İş arayan | — | Kişisel veri; saklama süresi dolunca silinir (3 / 6 / 12 ay). |
 | Albüm, Fotoğraf | Etkinlik (isteğe bağlı) | Kapak, sıra, altyazı. |
@@ -164,14 +167,14 @@ Yazılım ekibinin değiştirmesi gerekenler:
 | Panel yazı tipi (Gilroy) | Dada Haber prototipinin yayındaki kopyasından yüklenir | Lisanslı dosyalar `cader-panel/assets/font/` içine konmalı (`OKU.txt`). |
 | Site yazı tipi (Manrope) | Google Fonts | İstenirse yerel barındırma. |
 | Sosyal medya bağlantıları | `href="#"` | Site Ayarları'ndaki adreslerden gelecek. |
-| İsimler, telefonlar, IBAN, sayılar, tarih ve mahalle eski adları, kurucu ve başkan listeleri | Örnek veri | Dernekten gelecek gerçek veri. |
+| İsimler, telefonlar, sayılar, tarih ve mahalle eski adları, kurucu ve başkan listeleri | Örnek veri | Dernekten gelecek gerçek veri. |
 | Tarih ve nüfus bilgileri | Yer tutucu; kaynak alanları boş | Kaynak gösterilerek doldurulacak. |
 | Yasal metinler | Taslak başlıklar | Hukuk danışmanı yazacak. |
 | Harita | Bağlantı düğmeleri | Harita servisi entegrasyonu. |
 
 Prototipte çalışmayan (yalnız görünüm olan) kısımlar: form gönderimi, giriş, dosya yükleme, kırpma aracı, gerçek arama, sayfalama (tek sayfa), sosyal hesap bağlama, dışa aktarma. Bunlar bildirim (toast) ile simüle edilir.
 
-## 9. Son denetim (2 Aralık 2026)
+## 9. Son denetim (6 Aralık 2026)
 
 | Denetim | Site | Panel |
 |---|---|---|
@@ -183,7 +186,8 @@ Prototipte çalışmayan (yalnız görünüm olan) kısımlar: form gönderimi, 
 | Etiketsiz form alanı | 0 | 0 |
 | `alt` niteliği olmayan görsel | 0 | 0 |
 | Sayfa başına tek `h1` | evet | evet |
-| Yatay taşma (320, 360, 390, 430, 768, 1024, 1280, 1440, 1920 px) | 0 | 0 |
+| Yatay taşma (site: 320–1920 arası 15 genişlik × 44 sayfa = 660 kontrol; panel: 9 genişlik) | 0 | 0 |
+| Ekran dışına taşan öğe, kesilen başlık / düğme, 40 px'den kısa dokunma hedefi (site, 900 px altı) | 0 | — |
 | JavaScript hatası | 0 | 0 |
 | Tıklama denetimi (390 ve 1440 px) | 36 / 36 | 160 / 160 |
 
@@ -196,3 +200,17 @@ Denetlenemeyenler:
 - Gerçek telefon ve tarayıcı (Safari, Firefox) denemesi yapılmadı; testler masaüstü Chrome'un daraltılmış penceresindedir.
 - Erişilebilirlik için yalnız yapısal denetim yapıldı (etiket, alt, başlık); ekran okuyucu ve renk karşıtlığı ölçümü yapılmadı.
 - Panel, Dada Haber prototipinin kodu değil, ölçülerine göre yeniden yazılmış hâlidir. Bilinen farklar: ikonlar Font Awesome değil; haber düzenlemede Bildirim sekmesi yok (Push modülü kapsam dışı); takvimde süzgeçler yalnız Liste görünümünde; sütun katmanında yeni sütun açma çalışmıyor; Sistem Raporu ve Medya Havuzu alt sekmeleri yok; Hesaplar ekranı platforma göre gruplu değil.
+
+## 10. Revizyon 25 değişiklik listesi (6 Aralık 2026)
+
+| Alan | Değişiklik |
+|---|---|
+| Bağış | Site: `bagis.html` silindi; menü, mobil menü, footer düğmeleri, ana sayfa kısayolu ve bağış bandı kaldırıldı. Panel: Site Ayarları › Bağış sekmesi (banka hesapları), Sayfalar'daki “Bağış Yap” satırı, footer menüsü kalemi, vitrin kartı ve “Bağış bandı” bloğu kaldırıldı. Veri modelinde banka hesabı varlığı **yok**. |
+| Üst menü | Bağış düğmesinin yerine arama düğmesi (masaüstü ve mobil). |
+| Ana sayfa kısayolları | 6 kısayol: Etkinlikler, İş Rehberi, Vefat ve Taziye, Hafıza Arşivi, Yöresel Sözlük, Kariyer. |
+| Kariyer | İlan kartı sadeleşti (başlık altında ince çizgi). |
+| Firma detayı | Logo kutusu ve “Açık ilanlar” bloğu eklendi (eksik bağlantı tamamlandı: firma → ilan). |
+| Etkinlik detayı | Başlıktaki iki düğme kaldırıldı; katılım formundan mahalle / köy ve e-posta çıkarıldı. Panel katılım listesinden “Mahalle” sütunu çıkarıldı. |
+| Vefat detayı | Dernek taziye mesajı ve “mesaj yok” durumu eklendi. Panel: ilan düzenlemede “Dernek Taziye Mesajı” kutusu, Site Ayarları › Vefat sekmesi. |
+| İlçeler | Bloklar sırayla ters dizilir. |
+| Firma logoları | Baş harf kutuları sadeleşti; `assets/logo/<firma>.png` gelince logo görünür. |
